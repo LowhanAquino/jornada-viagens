@@ -34,7 +34,7 @@ button {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  color: var(--text-primary-color);
+ 
 }
 body{
   font-family: "Montserrat";
